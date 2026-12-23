@@ -6,6 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
 <style>
 :root{color-scheme:light;--bg:#fff;--ink:#111a3a;--soft:#525b7a;--line:#dde2f2;--blue:#1d3fc4;--btn:#1d3fc4}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1430;--ink:#eef1ff;--soft:#b3bce0;--line:#2a3563;--blue:#1a318f;--btn:#3f62ea}}
@@ -29,9 +30,7 @@ h2{font-size:21px;font-weight:600}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .e{padding-top:20px}
 .e p{color:var(--soft)}
-.map{position:relative;height:260px;margin:12px 0;border-radius:20px;overflow:hidden;background:var(--line)}
-.map iframe{display:block;width:100%;height:100%;border:0;pointer-events:none}
-.map i{position:absolute;left:50%;top:50%;width:150px;height:150px;margin:-75px 0 0 -75px;border-radius:50%;background:rgba(224,50,47,.22);border:3px solid #e0322f;pointer-events:none}
+#map{height:280px;margin:12px 0;border-radius:20px;overflow:hidden;background:var(--line);z-index:0}
 .go{background:none;color:var(--ink);border:2px solid var(--line)}
 </style>
 </head>
@@ -63,9 +62,20 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke
 <div class="b"><a href="tel:+5521974102990" aria-label="Ligar para Claudio"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521974102990" aria-label="WhatsApp do Claudio"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
 <div class="c"><div><h2>Giovanni</h2><span class="n">+55 21 97628-8226</span></div>
 <div class="b"><a href="tel:+5521976288226" aria-label="Ligar para Giovanni"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521976288226" aria-label="WhatsApp do Giovanni"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
-<div class="e"><h2>Moro nesta região</h2><p>Barra da Tijuca, Rio de Janeiro</p>
-<div class="map"><iframe title="Mapa da região da Barra da Tijuca" tabindex="-1" src="https://www.openstreetmap.org/export/embed.html?bbox=-43.425%2C-23.012%2C-43.375%2C-22.976&amp;layer=mapnik"></iframe><i></i></div>
-<a class="go" href="https://www.google.com/maps/@-22.994,-43.4,14z"><svg class="i"><use href="#p"/></svg>Abrir mapa da região</a></div>
+<div class="e"><h2>Moro por aqui</h2><p>Barra da Tijuca, Rio de Janeiro</p>
+<div id="map" role="img" aria-label="Mapa com um círculo na área onde o Beni mora"></div>
+<a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=-22.99505,-43.4045"><svg class="i"><use href="#p"/></svg>Abrir no mapa</a></div>
 </main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+if (window.L) {
+  const c = [-22.99505, -43.4045];
+  const m = L.map('map', {dragging: !L.Browser.mobile, scrollWheelZoom: false}).setView(c, 17);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
+  L.circle(c, {radius: 50, color: '#e0322f', weight: 3, fillOpacity: .22}).addTo(m);
+} else {
+  document.getElementById('map').style.display = 'none';
+}
+</script>
 </body>
 </html>
