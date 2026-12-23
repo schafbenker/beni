@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Oi, eu sou o Beni</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#111a3a;--soft:#525b7a;--line:#dde2f2;--blue:#1d3fc4;--btn:#1d3fc4}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c1430;--ink:#eef1ff;--soft:#b3bce0;--line:#2a3563;--blue:#1a318f;--btn:#3f62ea}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 Outfit,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,p{margin:0}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid #e0322f;outline-offset:3px}
+header{background:var(--blue);color:#fff;text-align:center;padding-bottom:28px}
+.tag{display:block;width:100%;height:208px}
+h1{font-size:clamp(30px,8.6vw,40px);line-height:1.08;font-weight:700;padding:6px 18px 0}
+header p{padding:8px 24px 0;font-size:18px}
+main{max-width:560px;margin:auto;padding:6px 18px 36px}
+.c{padding:18px 0;border-bottom:1px solid var(--line)}
+.c:last-child{border:0}
+.c>div:first-child{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px}
+h2{font-size:21px;font-weight:600}
+.n{color:var(--soft);font-size:18px;white-space:nowrap}
+.b{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}
+.b a{display:flex;align-items:center;justify-content:center;gap:9px;min-height:52px;border-radius:999px;font-weight:600;background:var(--btn);color:#fff}
+.b a+a{background:#12753c}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+</style>
+</head>
+<body>
+<header>
+<svg class="tag" viewBox="0 0 400 208" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Medalha com o nome Beni pendurada em uma coleira vermelha">
+<defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#b9c2d8"/></linearGradient></defs>
+<path d="M-900 0H1300V26H-900z" fill="#e0322f"/><path d="M-900 26H1300V34H-900z" fill="#a81f22"/>
+<path d="M-900 13H1300" stroke="#ff9a90" stroke-width="2" stroke-dasharray="10 7"/>
+<circle cx="200" cy="46" r="15" fill="none" stroke="#d5dbea" stroke-width="6"/>
+<circle cx="206" cy="133" r="70" fill="#0b1a5c" opacity=".4"/>
+<circle cx="200" cy="127" r="70" fill="url(#m)"/>
+<circle cx="200" cy="127" r="61" fill="none" stroke="#8f9ab8" stroke-width="2"/>
+<g fill="#1d2b66"><ellipse cx="200" cy="107" rx="13" ry="10"/><ellipse cx="181" cy="96" rx="5" ry="7"/><ellipse cx="193" cy="86" rx="5" ry="7.5"/><ellipse cx="207" cy="86" rx="5" ry="7.5"/><ellipse cx="219" cy="96" rx="5" ry="7"/></g>
+<text x="200" y="158" text-anchor="middle" font-family="Outfit,system-ui,sans-serif" font-weight="700" font-size="40" fill="#1d2b66">Beni</text>
+</svg>
+<h1>Oi, eu sou o Beni e&nbsp;estou perdido</h1>
+<p>Fale com um dos meus donos:</p>
+</header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="t" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 2a12 12 0 0 0 5.5 5.5l2-2.5 5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="w" viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/></symbol>
+</svg>
+<main>
+<div class="c"><div><h2>Raffaela</h2><span class="n">+55 21 97598-4697</span></div>
+<div class="b"><a href="tel:+5521975984697" aria-label="Ligar para Raffaela"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521975984697" aria-label="WhatsApp da Raffaela"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="c"><div><h2>Claudio</h2><span class="n">+55 21 97410-2990</span></div>
+<div class="b"><a href="tel:+5521974102990" aria-label="Ligar para Claudio"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521974102990" aria-label="WhatsApp do Claudio"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+<div class="c"><div><h2>Giovanni</h2><span class="n">+55 21 97628-8226</span></div>
+<div class="b"><a href="tel:+5521976288226" aria-label="Ligar para Giovanni"><svg class="i"><use href="#t"/></svg>Ligar</a><a href="https://wa.me/5521976288226" aria-label="WhatsApp do Giovanni"><svg class="i"><use href="#w"/></svg>WhatsApp</a></div></div>
+</main>
+</body>
+</html>
