@@ -72,7 +72,7 @@ if (window.L) {
   const c = [-22.99505, -43.4045];
   const m = L.map('map', {dragging: !L.Browser.mobile, scrollWheelZoom: false}).setView(c, 16);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);
-  L.circle(c, {radius: 150, color: '#e0322f', weight: 3, fillOpacity: .22}).addTo(m);
+  L.circle(c, {radius: 250, color: '#e0322f', weight: 3, fillOpacity: .22}).addTo(m);
 } else {
   document.getElementById('map').style.display = 'none';
 }
